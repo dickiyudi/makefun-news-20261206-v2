@@ -1,2 +1,3 @@
-# makefun-news-20261206-v2
+# News Image — 6 December 2026
+
 make.fun news-image bounty entry: today's news in one image
